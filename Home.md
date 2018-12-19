@@ -1,0 +1,17 @@
+# Sylvania Lightify Plugin for Indigo
+
+<img src="/assets/img/lightify-icon.png" width="150"/>&nbsp;&nbsp;&nbsp;<img src="/assets/img/indigo-icon.png" width="150"/>
+
+This plugin is for use with the Sylvania Osram Lightify color changing bulbs. The plugin is an extension of the Indigo 'Dimmer'
+device type, and hence supports all of the dimmer functionality available in Indigo. It leverages an open source python tcp library
+for communicating with the Lightify Hub. The plugin has NOT been tested with any other hubs besides the Lightify Hub.
+
+### Plugin Features
+* RGBW Support - extends the Indigo Dimmer device type - supports dimmer actions on/off/brightness/white levels/rgb levels
+* Device Types - supports 'Groups' ONLY (not individual bulbs)
+* Zigbee Hub - uses an open source tcp library - tested with the Lightify Hub ONLY
+* Scenes - supports creation of customized lighting scenes for the group of lights:
+  * 'Circadian' - automatically sets the group of lights based on time of day to match a 'circadian rhythm'
+  * 'Match Color/Temp' - all bulbs in a group will match the color/temp. Rotates the entire group through each of the different colors specified in the scene
+  * 'Rotate Color/Temp' - each bulb in a group can be a different color. Rotates each bulb through all the different colors specified in the scene
+
