@@ -10,7 +10,8 @@ So far the plugin is ONLY setup to work with a Lightify Group. You can create a 
 
 ### Plugin Config
 
-<img src="/assets/img/plugin-config.png" width="500"/>
+![Configure Plugin](wiki_images/plugin-config.png "Configure Plugin" | width=500)
+
 
 * IP address - REQUIRED - this is the IP address as configured in the hub
 * Enable Debugging - set to 'ON' to get debug output.
