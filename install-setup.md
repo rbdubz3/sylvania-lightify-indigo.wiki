@@ -18,7 +18,7 @@ So far the plugin is ONLY setup to work with a Lightify Group. You can create a 
 
 ### Device Config
 
-<img src="/assets/img/group-device-config.png" width="500"/>
+![Lightify Group Device Config](wiki_images/group-device-config.png "Lightify Group Device Config")
 
 * Choose Lightify Group - select from the list of groups configured on the Lightify Hub. Be sure to setup the groups using
 the Lightify mobile app prior to this step.

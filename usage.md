@@ -14,7 +14,7 @@ NOTE: Some of the dimmer type actions have yet to be implemented - brighten by/d
 
 The plugin provides actions to start and stop a scene.
 
-<img src="/assets/img/start-scene.png" width="500"/>
+![Start Scene](wiki_images/start-scene.png "Start Scene")
 
 * For 'Start Scene', simply choose the desired scene for your device.
 * When a group is turned off, the scene will automatically be turned off.
