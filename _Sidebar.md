@@ -1,8 +1,5 @@
 # Sylvania Lightify Plugin for Indigo
 
-![Lightify Icon](wiki_images/lightify-icon.png "Lightify Icon")
-
-
 <img src="https://github.com/rbdubz3/sylvania-lightify-indigo/blob/master/assets/img/lightify-icon.png" width="75"/>
 
 ### [Home](Home)
