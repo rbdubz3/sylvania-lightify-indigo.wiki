@@ -14,16 +14,21 @@
 
 ### [Usage](usage)
 
-  * [Start Up](usage#start-up)
+  * [Device Actions](usage#plugin-actions)
 
-  * [Indigo UI](usage#indigo-ui-home-window-device-info)
+  * [Scripting Support](usage#scripting-support)
 
-  * [Built-In Indigo Controls](usage#built-in-indigo-controls)
+### [Scenes](scenes)
 
-  * [Device Actions](usage#device-actions)
+  * [Circadian](scenes#circadian)
 
-  * [LIFX Actions](usage#lifx-actions)
+  * [Match Color/Temp](scenes#match)
 
-  * [Custom States](usage#custom-states)
+  * [Rotate Color/Temp](scenes#rotate)
 
-  * [Scripting](usage#scripting)
+### [Support and Troubleshooting](support-troubleshooting)
+
+  * [Indigo Forum](support-troubleshooting#indigo-forum)
+
+  * [Known Issues](support-troubleshooting#known-issues)
+
