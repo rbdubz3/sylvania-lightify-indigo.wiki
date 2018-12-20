@@ -5,6 +5,8 @@
 
 ### [Home](Home)
 
+### [Releases](releases)
+
 ### [Installation and Setup](install-setup)
 
   * [Sylvania Required Setup](install-setup#sylvania)
