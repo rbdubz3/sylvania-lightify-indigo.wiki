@@ -5,6 +5,10 @@
 
 ### [Home](Home)
 
+  * [Plugin Features](home#plugin-features)
+
+  * [Supported Bulbs and Indigo Device Types](home#supported-bulbs-and-indigo-device-types)
+
 ### [Releases](releases)
 
 ### [Installation and Setup](install-setup)
