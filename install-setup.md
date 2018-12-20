@@ -18,6 +18,12 @@ So far the plugin is ONLY setup to work with a Lightify Group. You can create a 
 
 ### Device Config
 
+The plugin has ONLY been setup to work with Lightify Groups. Groups are setup via the Lightify mobile app. Prior to setting
+up your Indigo device, please be sure to go thru the Lightify mobile app setup for a group.
+
+Support for a single bulb Device Type is TBD. You can still use the plugin with a single bulb however, you just need to
+setup a Lightify Group comprised of the single bulb.
+
 ![Lightify Group Device Config](wiki_images/group-device-config.png "Lightify Group Device Config")
 
 * Choose Lightify Group - select from the list of groups configured on the Lightify Hub. Be sure to setup the groups using
