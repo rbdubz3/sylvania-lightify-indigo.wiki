@@ -1,7 +1,7 @@
 # Sylvania Lightify Plugin for Indigo
 
 This [Indigo Domotics][5] plugin is for use with the [Sylvania Osram Lightify][2] color changing bulbs. The plugin is an extension of the Indigo 'Dimmer'
-device type, and hence supports all of the dimmer functionality available in Indigo. It leverages an open source python tcp library
+device type, and hence supports 'most' of the dimmer functionality available in Indigo. It leverages an open source python tcp library
 for communicating with the [Lightify Hub][1]. The plugin has NOT been tested with any other hubs besides the [Lightify Hub][1].
 
 ### Plugin Features
