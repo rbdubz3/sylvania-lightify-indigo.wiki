@@ -1,3 +1,10 @@
+### V1.0.3
+Date: 01/01/2019
+
+Bug Fixes:
+- Fixed pluginPrefs persistence for scenes
+- Fixed issues with list display of scenes/ctemp/rgb
+
 ### V1.0.2
 Date: 12/20/2018
 
