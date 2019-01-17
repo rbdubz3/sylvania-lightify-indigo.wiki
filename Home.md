@@ -19,7 +19,7 @@ for communicating with the [Lightify Hub][1]. The plugin has NOT been tested wit
 Several different Lightify Zigbee bulbs have been used and work great.
 However, the plugin currently doesn't validate or check different Lightify bulbs to see if they are supported.
 
-To date, the bulb types listed below have without issue. Product info can be found on the [Sylvania Osram Lightify][2] site:
+To date, the bulb types listed below have been used without issue. Product info can be found on the [Sylvania Osram Lightify][2] site:
   * Color RGBW - A19 / BR30 / Indoor Flex Strip / RT 5|6 Recessed Can
   * Tunable/Adjustable White - MR16 / Under Cabinet Light 18"
 
