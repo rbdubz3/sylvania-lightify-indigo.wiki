@@ -1,8 +1,9 @@
 # Sylvania Lightify Plugin for Indigo
 
 This [Indigo Domotics][5] plugin is for use with the [Sylvania Osram Lightify][2] color changing bulbs. The plugin is an extension of the Indigo 'Dimmer'
-device type, and hence supports 'most' of the dimmer functionality available in Indigo. It leverages an open source python tcp library
-for communicating with the [Lightify Hub][1]. The plugin has NOT been tested with any other hubs besides the [Lightify Hub][1].
+device type, and hence supports 'most' of the dimmer functionality available in Indigo. It leverages an open source python library,
+which communicates with the [Lightify Hub][1] via LAN TCP port 4000 using a binary protocol.
+The plugin has NOT been tested with any other gateways besides the [Lightify Hub][1].
 
 ### Plugin Features
 * RGBW Support - extends the Indigo Dimmer device type - supports dimmer actions on/off/brightness/white levels/rgb levels
@@ -25,7 +26,7 @@ To date, the bulb types listed below have been used without issue. Product info 
 
 The Color RGBW bulbs are more expensive, but highly recommended over the tunable/adjustable white ones. The main
 product deficiency with the tunable/adjustable white bulbs is they have a minimum color temp of 2700K. For the 'Circadian'
-scene functionality, it is desirable to go down much lower - closer to 1500K for a nice warm yellow/orange glow.
+scene functionality, it is desirable to go down much lower - closer to 1900K for a nice warm yellow/orange glow.
 
 ##### Indigo Device Types
 As stated above, the plugin has ONLY been setup to work with Lightify Groups. Groups are setup via the Lightify mobile app.

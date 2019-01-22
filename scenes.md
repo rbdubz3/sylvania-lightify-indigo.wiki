@@ -30,7 +30,7 @@ also Max&gt;Pre-Sunset&gt;Post-Sunset&gt;Late Night.
 
 * Format: Late Night, Pre-Sunrise, Post-Sunrise, AM Peak, Max Temp, Pre-Sunset, Post-Sunset.
 Examples below:
-  * Color Temp(1500K-6500K): 1500,2300,4000,6400,6500,4500,2200</Label>
+  * Color Temp(1900K-6500K): 1900,2300,4000,6400,6500,4500,2200</Label>
   * Brightness(1%-100%): 15,35,80,95,100,80,40</Label>
 
 
@@ -42,7 +42,7 @@ settings - including rgb/temp/brightness and transition time in millis.
 ![Match Color/Temp Scene](wiki_images/match-colors-scene.png "Match Color/Temp Scene")
 
 For each setting below, choose between either RGB or White Temperature. If ColorTemp is provided, the RGB values
-will be ignored. RGB values are 0-255, ColorTemp in Kelvin is 1500-6500, Brightness % 0-100,
+will be ignored. RGB values are 0-255, ColorTemp in Kelvin is 1900-6500, Brightness % 0-100,
 Transition in milliseconds (1 sec = 1000 millis). If a setting isn't used, just leave empty.
 
 * Format: Values should be formatted as follows: R, G, B, Temp, Brightness, Transition time.
