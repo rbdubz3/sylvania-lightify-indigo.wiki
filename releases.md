@@ -1,3 +1,13 @@
+### V2.0.1
+Date: 06/20/2022
+
+Update to the 1.0.7.3 version of the python lightify library
+
+### V2.0.0
+Date: 06/19/2022
+
+Updated plugin for Python 3 compatibility and Indigo v2022.1.0+ versions
+
 ### V1.0.3
 Date: 01/01/2019
 
